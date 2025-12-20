@@ -1,7 +1,11 @@
 {
   "name": "caspian",
   "version": "0.1.0",
-  "description": "",
+  "description": "Caspian OIDC Inspector",
+  "author": {
+    "email": "mac@riversoforion.com",
+    "name": "Eric McIntyre"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite dev",
